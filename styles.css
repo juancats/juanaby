@@ -1,0 +1,75 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+:root{
+    --primary-color: #ffe5ecff;
+    --pastel-pink: #ffc2d1ff;
+    --cherry-blossom: #ffb3c6ff;
+    --cotton-candy: #ff8fabff;
+    --petal-rouge: #fb6f92ff;
+}
+
+body{
+    font-family: "Playfair Display";
+    box-sizing: border-box;
+    margin: 0;
+    background-color:#FFD1DC;
+}
+
+div, header, nav, ul, h1, h2, p, img{
+    box-sizing: border-box;
+}
+
+.section{
+    height: 100vh;
+    box-sizing: border-box;
+    background-image: url("background_kiss.jpeg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position-x: center;
+    background-position-y: center;   
+    z-index: 1;
+    color: #540212;
+    display: flex;
+}
+
+.section__item-container{
+    position: relative;
+    z-index: 10;
+    margin: auto;
+    text-align: center;
+    max-width: 700px;
+}
+
+.section__item-container p{
+    text-wrap: pretty;
+    font-size: 1.5rem;
+    margin: 0;
+    margin-top: 1rem;
+}
+
+.section__img{
+    min-width: 250px;
+    max-width: 40%;
+    border-radius: 50%;
+    border: 6px solid #540212;
+    margin: 20px;
+    box-shadow: #540212 0px 0px 20px;
+}
+
+h1{
+    margin: 0;
+    font-size: 3.5rem;
+    text-wrap: balance;
+}
+
+.section__overlay{
+    height: 100vh;
+    width: 100%;
+    background-color: #FDD7;
+    position: absolute;
+}
+    
